@@ -19,8 +19,18 @@
       <itunes:name>Cola</itunes:name>
     </itunes:owner>
     <item>
+      <title>幾千個量子位元，為什麼還解不了密？</title>
+      <description>Cola和阿樂聊量子電腦現在做到哪裡：物理位元破千、邏輯位元還在實驗階段，以及破解RSA-2048到底還差多遠</description>
+      <itunes:author>Cola</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:04:45</itunes:duration>
+      <enclosure url="https://lacola-w.github.io/cola-podcast/ep02.mp3" length="4581630" type="audio/mpeg"/>
+      <guid isPermaLink="false">cola-podcast-ep02-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title>PQC與量子電腦：十二月初那場警鐘到底在急什麼</title>
-      <description>Cola和阿哲聊2026年12月美國政府的後量子遷移聲明、Anthropic的格密碼論文，以及為什麼後量子標準還站得住</description>
+      <description>Cola和阿樂聊2026年12月美國政府的後量子遷移聲明、Anthropic的格密碼論文，以及為什麼後量子標準還站得住</description>
       <itunes:author>Cola</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>00:05:09</itunes:duration>
