@@ -4,9 +4,9 @@
     <title>巴飛特愛喝可樂</title>
     <link>https://lacola-w.github.io/cola-podcast/</link>
     <language>zh-Hant-TW</language>
-    <description>Cola和阿樂聊後量子密碼與量子電腦，每週更新一集。</description>
+    <description>Cola和阿樂聊後量子密碼與量子電腦，每週三、週五更新</description>
     <itunes:author>Cola</itunes:author>
-    <itunes:summary>Cola和阿樂聊後量子密碼與量子電腦，每週更新一集。</itunes:summary>
+    <itunes:summary>Cola和阿樂聊後量子密碼與量子電腦，每週三、週五更新</itunes:summary>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://lacola-w.github.io/cola-podcast/cover3.jpg"/>
@@ -19,6 +19,16 @@
       <itunes:name>Cola</itunes:name>
       <itunes:email>support.nkcl@gmail.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>你的瀏覽器，已經悄悄換上後量子密碼了嗎？</title>
+      <description>Cola和阿樂聊後量子密碼怎麼換進瀏覽器和手機：混合式鑰匙交換、普及到什麼程度、還沒換的部分，以及台灣 PQC 題材的兩個日期。結尾有小聽眾親自問爸爸一個問題，下一集回答。</description>
+      <itunes:author>Cola</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:05:18</itunes:duration>
+      <enclosure url="https://lacola-w.github.io/cola-podcast/ep03.mp3" length="5087155" type="audio/mpeg"/>
+      <guid isPermaLink="false">cola-podcast-ep03-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
     <item>
       <title>幾千個量子位元，為什麼還解不了密？</title>
       <description>Cola和阿樂聊量子電腦現在做到哪裡：物理位元破千、邏輯位元還在實驗階段，以及破解RSA-2048到底還差多遠</description>
