@@ -20,6 +20,16 @@
       <itunes:email>support.nkcl@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>Cola 的 Roblox 密碼問題，答案來了</title>
+      <description>Cola和阿樂先回答上一集小聽眾的問題：量子電腦現在會不會破解遊戲密碼？再聊密碼、加密、簽章有什麼不同，為什麼要活很多年的簽章最難換，以及台灣 PQC 題材的詢問、樣機與展示怎麼分。</description>
+      <itunes:author>Cola</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:05:15</itunes:duration>
+      <enclosure url="https://lacola-w.github.io/cola-podcast/ep04.mp3" length="5075300" type="audio/mpeg"/>
+      <guid isPermaLink="false">cola-podcast-ep04-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title>你的瀏覽器，已經悄悄換上後量子密碼了嗎？</title>
       <description>Cola和阿樂聊後量子密碼怎麼換進瀏覽器和手機：混合式鑰匙交換、普及到什麼程度、還沒換的部分，以及台灣 PQC 題材的兩個日期。結尾有小聽眾親自問爸爸一個問題，下一集回答。</description>
       <itunes:author>Cola</itunes:author>
